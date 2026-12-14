@@ -183,8 +183,7 @@ It helped me understand how raw data can be transformed into meaningful visual i
 ## 👨‍💻 Project Type
 
 **Domain:** Formula 1 / Automotive Analytics  
-**Project:** Car Performance Analytics Dashboard  
-**Level:** Beginner  
+**Project:** F1 Car Performance Analytics Dashboard   
 **Platform:** Microsoft Excel  
 **Tools:** Power Query, Power Pivot, Pivot Tables, Pivot Charts
 
